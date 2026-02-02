@@ -1,1 +1,2 @@
-# NotebookLM
+Repositório para entregar um projeto de engenharia de prompts, parte do curso de IA Generativa da plataforma DIO em parceira com o Bradesco. Utilizando o NotebookLM, realizei um miniguia acerca do economista John Maynard Keynes (1883-1946), um dos principais nomes da macroeconomia moderna, explicando suas principais ideias e aplicações. A plataforma possibilita inúmeras formas de aprendizado (resumos em áudio, testes, apresentação de slides, flashcards, vídeos, entre outros) com base em fontes fornecidas e/ou sugeridas, além de um chat para tirar as próprias dúvidas e fazer relações sobre o conteúdo. 
+Link para acesso: https://notebooklm.google.com/notebook/1093c71f-8be5-40cc-a639-2942767d497f
